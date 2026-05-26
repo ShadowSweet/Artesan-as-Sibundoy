@@ -1,0 +1,6 @@
+{
+  "name": "Artesanías Sibundoy",
+  "description": "Tienda premium de artesanías de Sibundoy talladas en madera e impresión 3D con mostacilla, con pagos de envío nacional/internacional, seguimiento en tiempo real y chat con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
